@@ -1,1 +1,8 @@
-Welcome to the DlugInHelp wiki!
+# 출석
+
+**출석을 하고 포인트를 획득합니다.**
+
+* 접두사 + `ㅊㅊ`, `출석`, `출책`, `출석체크`, `출석채크`
+
+
+![주석 2021-10-06 150204](https://user-images.githubusercontent.com/59546443/136148858-07d6e1e6-8217-4779-bb55-410cd8d06687.jpg)
