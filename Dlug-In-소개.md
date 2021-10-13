@@ -19,5 +19,5 @@
     - Discord.py 1.7.3를 사용합니다.
     - MariaDB를 사용합니다.
   * Server
-    - ubuntu 20.04 LTS (2021-10-05 서버 이전)
+    - ubuntu 20.04 LTS
 
