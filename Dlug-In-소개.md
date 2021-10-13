@@ -9,7 +9,7 @@
 
 ### [초대코드](https://discord.com/oauth2/authorize?client_id=475715049198190602&permissions=1133584&scope=bot)  
 
--진행되고 있는 프로젝트입니다.
+# 진행되고 있는 프로젝트입니다.
  * DlugIn은 무료 디스코드 봇입니다.
  * 1인 개발 프로젝트 입니다.
 
